@@ -1,0 +1,26 @@
+
+# Python related
+__pycache__/     # Python cache files
+*.pyc            # Compiled Python files
+venv/            # Virtual environment
+.env             # Secret API keys
+
+# Database files
+*.db             # SQLite database files
+*.sqlite3        # SQLite files
+
+# IDE files
+.vscode/         # VS Code settings
+.idea/           # PyCharm settings
+
+# System files
+.DS_Store        # Mac system file
+Thumbs.db        # Windows thumbnail cache
+
+# Logs
+*.log            # Log files
+logs/            # Logs folder
+
+# Temporary files
+temp/
+tmp/
