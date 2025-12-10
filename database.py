@@ -2,7 +2,7 @@
 import sqlite3
 
 class DatabaseManager:
-    def __init__(self, db_name="data/diplora.db"):  # এখানে change
+    def __init__(self, db_name="data/diplora.db"): 
         self.db_name = db_name
         self.init_database()
     
@@ -39,7 +39,7 @@ class DatabaseManager:
         conn.commit()
         conn.close()
         
-        print(f"✅ Database '{self.db_name}' created with sample data for DipLora")
+        print(f" Database '{self.db_name}' created with sample data for DipLora")
     def get_all_questions(self):
         """Get all questions from database"""
         conn = sqlite3.connect(self.db_name)

@@ -1,8 +1,8 @@
-# 🎓 DipLora - AI Learning Platform
+# DipLora - AI Learning Platform
 
 A smart Q&A platform with AI integration for digital literacy education.
 
-## 🚀 Features
+## Features
 - FastAPI Backend
 - SQLite Database  
 - Gemini AI Integration
@@ -10,4 +10,4 @@ A smart Q&A platform with AI integration for digital literacy education.
 - Error Handling & CORS
 - Auto-generated API Documentation
 
-## 📁 Project Structure
+## Project Structure

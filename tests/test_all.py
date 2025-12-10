@@ -24,37 +24,37 @@ passed = 0
 failed = 0
 
 for name, endpoint in tests:
-    print(f"📋 {name}: {endpoint}")
+    print(f" {name}: {endpoint}")
     
     try:
         # Send GET request
         response = requests.get(BASE_URL + endpoint, timeout=5)
         
         if response.status_code == 200:
-            print(f"   ✅ Status: {response.status_code} - PASSED")
+            print(f"    Status: {response.status_code} - PASSED")
             passed += 1
         else:
-            print(f"   ❌ Status: {response.status_code} - FAILED")
+            print(f"    Status: {response.status_code} - FAILED")
             failed += 1
             
     except requests.exceptions.ConnectionError:
-        print(f"   ❌ Error: Cannot connect to server!")
-        print(f"   💡 Make sure server is running: python main.py")
+        print(f"    Error: Cannot connect to server!")
+        print(f"    Make sure server is running: python main.py")
         failed += 1
     except Exception as e:
-        print(f"   ❌ Error: {str(e)[:50]}")
+        print(f"    Error: {str(e)[:50]}")
         failed += 1
     
     print()
 
 # Results
 print("=" * 50)
-print(f"📊 RESULTS: {passed} passed, {failed} failed")
+print(f"RESULTS: {passed} passed, {failed} failed")
 
 if failed == 0:
-    print("🎉 ALL TESTS PASSED!")
+    print(" ALL TESTS PASSED!")
 else:
-    print("⚠️ Some tests failed. Check above for errors.")
+    print(" Some tests failed. Check above for errors.")
 
-print(f"\n🌐 API Docs: {BASE_URL}/docs")
-print(f"🏠 Homepage: {BASE_URL}/")
+print(f"\n API Docs: {BASE_URL}/docs")
+print(f" Homepage: {BASE_URL}/")

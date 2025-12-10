@@ -364,7 +364,7 @@ def get_question_by_id(question_id: int):
 @app.get("/ai/summarize")
 def ai_summarize(text: str, language: str = "bangla"):
     """
-    AI দিয়ে টেক্সট সামারি করো
+    summarize text with AI
     """
     try:
         # Input validation
@@ -397,7 +397,7 @@ def ai_summarize(text: str, language: str = "bangla"):
 
 @app.get("/ai/test")
 def ai_test():
-    """AI সার্ভিস টেস্ট এন্ডপয়েন্ট"""
+    """AI service test endpoint"""
     return {
         "message": "DipLora AI Service",
         "status": "active",
@@ -412,7 +412,7 @@ def ai_test():
 
 @app.get("/ai/help/{topic}")
 def ai_help(topic: str):
-    """AI দিয়ে কোন টপিক সম্পর্কে সাহায্য নাও"""
+    """get help with any topic with ai"""
     try:
         # Input validation
         if not topic or len(topic.strip()) == 0:
@@ -438,7 +438,7 @@ def ai_help(topic: str):
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"AI service error: {str(e)}")
 
-# ============ 404 HANDLER ============
+#404 hanbler
 @app.exception_handler(404)
 async def not_found_handler(request: Request, exc: Exception):
     """404 Not Found errors handle করবে"""
@@ -465,11 +465,11 @@ async def not_found_handler(request: Request, exc: Exception):
         }
     )
 
-# ============ SERVER START ============
+#  server start 
 if __name__ == "__main__":
-    print("🚀 Starting DipLora Server...")
-    print("🌐 API Docs: http://localhost:8001/docs")
-    print("📚 Home: http://localhost:8001/")
-    print("🤖 AI APIs: /ai/summarize, /ai/test, /ai/help/{topic}")
-    print("⏹️  Press CTRL+C to stop server\n")
-    uvicorn.run(app, host="0.0.0.0", port=8001)
+    print("Starting DipLora Server...")
+    print("API Docs: http://localhost:8001/docs")
+    print("Home: http://localhost:8001/")
+    print("AI APIs: /ai/summarize, /ai/test, /ai/help/{topic}")
+    print("Press CTRL+C to stop server\n")
+    uvicorn.run(app, host="0.0.0.0", port=8001) # availabel port 8080,9000

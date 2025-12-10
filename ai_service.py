@@ -1,11 +1,11 @@
 # ai_service.py - SIMPLE VERSION (তোমার জন্য)
 
-print("🤖 Loading AI Service...")
+print("Loading AI Service...")
 
 # প্রথমে মক ভার্সন তৈরি করি
 class AIService:
     def __init__(self):
-        print("✅ AI Service Created (Mock Mode)")
+        print("AI Service Created (Mock Mode)")
         self.mock_mode = True
     
     def summarize_text(self, text: str, language: str = "bangla"):
@@ -26,15 +26,15 @@ class AIService:
             """
         else:
             response = f"""
-📝 **AI Summary:**
+ **AI Summary:**
 You wrote: "{text[:50]}..."
 
-🔑 **Key Points:**
+**Key Points:**
 • This is an important topic
 • Practice is essential
 • Regular study needed
 
-💡 **Advice:**
+**Advice:**
 Practice 1 hour daily.
             """
         
@@ -45,6 +45,6 @@ Practice 1 hour daily.
             "mode": "mock"
         }
 
-# AI সার্ভিস তৈরি
+# AI service
 ai_service = AIService()
-print("🎯 AI Service Ready to Use!")
+print(" AI Service Ready to Use!")
